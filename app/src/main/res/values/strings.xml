@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AppLock</string>
+    <string name="accessibility_service_description">Monitors app launches to provide security features</string>
+</resources>
